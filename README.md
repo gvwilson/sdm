@@ -5,7 +5,10 @@ Clint just got what he deserves, but whodunnit?
 
 ## Collaborators
 
+-   [Sana Hasheminia](https://github.com/SanaTK1)
 -   [Jane Felicia Jonatan](https://github.com/kynmiiso)
+-   [Olivia Markow](https://github.com/oliviamrkw)
+-   [Mihir Pullakhandam](https://github.com/MihirP30)
 -   [Greg Wilson](https://github.com/gvwilson)
 -   [Caroline Xiao](https://github.com/hydroxyl-radical)
 -   [Nicole Yu](https://github.com/nyu24)
