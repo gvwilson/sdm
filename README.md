@@ -7,7 +7,7 @@ Clint just got what he deserves, but whodunnit?
 
 -   [Sana Hasheminia](https://github.com/SanaTK1), third year student in computer science and psychology
 -   [Jane Felicia Jonatan](https://github.com/kynmiiso)
--   [Olivia Markow](https://github.com/oliviamrkw)
+-   [Olivia Markow](https://github.com/oliviamrkw), third year student in computer science
 -   [Mihir Pullakhandam](https://github.com/MihirP30)
 -   [Greg Wilson](https://github.com/gvwilson)
 -   [Caroline Xiao](https://github.com/hydroxyl-radical)
